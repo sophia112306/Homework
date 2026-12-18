@@ -488,42 +488,27 @@
                   <div>
                     <input type="text" placeholder="Full Name ">
                   </div>
-                  <tr>
-  
-  <td colspan="2">
-    <!-- Add a select element for country code -->
-    <select>
-      <option value="+1"> (United States) +1</option>
-      <option value="+44"> (United Kingdom) +44</option>
-      <option value="+81"> (Japan) +81</option>
-      <option value="+86"> (China) +86</option>
-      <option value="+91"> (India) +91</option>
-      <option value="+886" selected> (Taiwan) +886</option>
-      <option value="+82"> (South Korea) +82</option>
-      <option value="+33"> (France) +33</option>
-      <option value="+49"> (Germany) +49</option>
-      <option value="+7"> (Russia) +7</option>
-      <option value="+39"> (Italy) +39</option>
-      <option value="+34"> (Spain) +34</option>
-      <option value="+81"> (Japan) +81</option>
-      <option value="+82"> (South Korea) +82</option>
-      <option value="+65"> (Singapore) +65</option>
-      <option value="+91"> (India) +91</option>
-      <option value="+54"> (Argentina) +54</option>
-      <option value="+55"> (Brazil) +55</option>
-      <!-- Add more options as needed -->
-    </select>
-  </td>
-</tr>
-<tr>
-  
-  <td colspan="2">
-    <!-- Phone number input -->
-    <input type="text" placeholder="Enter your phone number">
-  </td>
-</tr>
                   <div>
-                    <input type="text" placeholder="Phone Number">
+                    <select class="form-control" name="country_code" aria-label="Country code">
+                      <option value="+1"> (United States) +1</option>
+                      <option value="+44"> (United Kingdom) +44</option>
+                      <option value="+81"> (Japan) +81</option>
+                      <option value="+86"> (China) +86</option>
+                      <option value="+91"> (India) +91</option>
+                      <option value="+886" selected> (Taiwan) +886</option>
+                      <option value="+82"> (South Korea) +82</option>
+                      <option value="+33"> (France) +33</option>
+                      <option value="+49"> (Germany) +49</option>
+                      <option value="+7"> (Russia) +7</option>
+                      <option value="+39"> (Italy) +39</option>
+                      <option value="+34"> (Spain) +34</option>
+                      <option value="+65"> (Singapore) +65</option>
+                      <option value="+54"> (Argentina) +54</option>
+                      <option value="+55"> (Brazil) +55</option>
+                    </select>
+                  </div>
+                  <div>
+                    <input type="tel" name="phone" placeholder="Phone Number">
                   </div>
                   <div>
                     <input type="email" placeholder="Email Address">
